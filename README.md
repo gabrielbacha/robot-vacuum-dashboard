@@ -1,5 +1,7 @@
 # Robot Vacuum Dashboard
 
+> Fork of [ju1ced/robot-vacuum-dashboard](https://github.com/ju1ced/robot-vacuum-dashboard) with changes that are not in the original.
+
 Een complete, responsieve Home Assistant-dashboardkaart voor robotstofzuigers. De kaart is ontwikkeld rond de officiële **Ecovacs**-integratie en de DEEBOT N8+, maar gebruikt de standaard Home Assistant `vacuum`-acties en werkt daardoor ook met andere merken.
 
 ![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)
@@ -44,7 +46,7 @@ Tot de repository in de standaard HACS-catalogus is opgenomen:
 3. Voeg toe:
 
    ```text
-   https://github.com/ju1ced/robot-vacuum-dashboard
+   https://github.com/gabrielbacha/robot-vacuum-dashboard
    ```
 
 4. Kies categorie **Dashboard**.
@@ -90,7 +92,7 @@ automatisch terug op de gewone afbeelding. Zet desgewenst expliciet
 `map_render_mode: image` om altijd de compatibele afbeeldingsweergave te gebruiken.
 
 Installeer de companion via HACS als aangepaste **Integratie** uit
-[`ju1ced/ecovacs-map-data`](https://github.com/ju1ced/ecovacs-map-data). Herstart
+[`gabrielbacha/ecovacs-map-data`](https://github.com/gabrielbacha/ecovacs-map-data). Herstart
 Home Assistant en voeg daarna **Ecovacs Map Data** toe via **Instellingen →
 Apparaten & diensten → Integratie toevoegen**. Zonder companion blijft de
 bestaande live kaart en kamerkeuze volledig werken.
